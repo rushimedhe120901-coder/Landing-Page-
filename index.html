@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Hrushikesh Madhe – Premium Landing Page</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f8f9fc;
+    color: #333;
+  }
+  header {
+    background: linear-gradient(135deg, #1E3A8A, #3B82F6);
+    padding: 50px 20px;
+    text-align: center;
+    color: white;
+  }
+  header img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 4px solid #FFD700;
+    margin-bottom: 20px;
+  }
+  .header-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    background: #FFD700;
+    color: #1E3A8A;
+    font-weight: 700;
+    text-decoration: none;
+    margin-top: 5px;
+    font-size: 18px;
+    transition: 0.3s;
+  }
+  .header-btn:hover { background: #e6c200; }
+  header .subline {
+    font-size: 14px;
+    margin-top: -10px;
+    color: #e0e7ff;
+    max-width: 620px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+  }
+
+  h2 {
+    text-align: center;
+    font-size: 26px;
+    color: #1E3A8A;
+    margin-bottom: 20px;
+    font-weight: 700;
+  }
+
+  .benefits, .testimonials {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+
+  .box .icon {
+    font-size: 34px;
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  .box h3 {
+    margin: 0;
+    font-size: 22px;
+    color: #1E3A8A;
+    font-weight: 800;
+  }
+
+  .box p {
+    margin-top: 8px;
+    font-size: 15px;
+    color: #555;
+  }
+
+  .cta {
+    text-align: center;
+    margin-top: 40px;
+    padding: 40px 20px;
+    background: #fff3cd;
+    border-radius: 12px;
+  }
+
+  /* UPDATED CTA BUTTON STYLES */
+  .cta-btn {
+    display: inline-block;
+    padding: 14px 34px;
+    background: linear-gradient(90deg,#FFD166 0%, #FFB703 40%, #F59E0B 100%);
+    color: #08203a;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 900;
+    border-radius: 14px;
+    margin-top: 10px;
+    transition: transform 180ms ease, box-shadow 180ms ease;
+    box-shadow: 0 8px 30px rgba(21, 40, 85, 0.18), 0 2px 6px rgba(0,0,0,0.08);
+    border: 1px solid rgba(255,255,255,0.25);
+    letter-spacing: 0.6px;
+    text-transform: none;
+    position: relative;
+    overflow: hidden;
+    animation: pulse 3000ms infinite;
+  }
+
+  .cta-btn::after {
+    content: '';
+    position: absolute;
+    left: -30%;
+    top: -30%;
+    width: 60%;
+    height: 160%;
+    transform: rotate(25deg);
+    background: rgba(255,255,255,0.12);
+    transition: left 350ms ease;
+  }
+
+  .cta-btn:hover::after { left: 120%; }
+  .cta-btn:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 50px rgba(21, 40, 85, 0.26);
+  }
+
+  @keyframes pulse {
+    0% { box-shadow: 0 8px 30px rgba(21, 40, 85, 0.12); }
+    50% { box-shadow: 0 14px 38px rgba(21, 40, 85, 0.18); }
+    100% { box-shadow: 0 8px 30px rgba(21, 40, 85, 0.12); }
+  }
+
+  @media (min-width: 700px) {
+    .benefits, .testimonials {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  @media (max-width:520px){
+    .cta-btn{padding:12px 20px;font-size:18px;}
+  }
+</style>
+</head>
+<body>
+<header>
+  <img src="https://uploads.onecompiler.io/4454vcwg8/4454vachy/5325.jpg" alt="Hrushikesh Madhe">
+  <h1>Master Affiliate Marketing With Hrushikesh Medhe</h1>
+  <p class="subline">
+    Transform your income with elite strategies. Join elite affiliates earning $10K+ monthly through proven, high-converting methods.
+  </p>
+  <a href="https://skillinspire.org" class="header-btn" target="_blank" rel="noopener">Buy Now</a>
+</header>
+
+<section>
+  <h2>Why Elite Affiliates Choose Me</h2>
+  <div class="benefits">
+    <div class="box">
+      <div class="icon">💰</div>
+      <h3>Elite Commissions</h3>
+      <p>Secure up to 50% commissions on premium products with instant payouts.</p>
+    </div>
+    <div class="box">
+      <div class="icon">🚀</div>
+      <h3>Effortless Launch</h3>
+      <p>Start in under 10 minutes with expert-guided tools and zero upfront costs.</p>
+    </div>
+    <div class="box">
+      <div class="icon">📈</div>
+      <h3>Guaranteed Growth</h3>
+      <p>Access exclusive strategies that have generated millions for top performers.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Success Stories from My Affiliates</h2>
+  <div class="testimonials">
+    <div class="box">
+      <h3>Rajesh Kumar</h3>
+      <p>"Ashis's elite methods skyrocketed my earnings from $0 to $5,000/month."</p>
+    </div>
+    <div class="box">
+      <h3>Priya Sharma</h3>
+      <p>"The most professional training I've seen. My leads convert at 40% now—unbelievable."</p>
+    </div>
+    <div class="box">
+      <h3>Anil Gupta</h3>
+      <p>"Ashis Sahoo is the affiliate guru. My business exploded thanks to his premium insights."</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Don't Miss Out – Secure Your Elite Status</h2>
+  <p>Limited spots available. Enroll today and receive your first high-paying affiliate link instantly.</p>
+  <a href="#" class="cta-btn" onclick="openHello(event)">Enroll Now &amp; Start Earning</a>
+</section>
+
+<script>
+function openHello(e) {
+  e.preventDefault();
+
+  const html = `<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hello HRUSHIKESH</title>
+<style>
+  body{margin:0;font-family:'Poppins',sans-serif;background:linear-gradient(135deg,#0f172a,#1e3a8a);color:#fff;display:flex;align-items:center;justify-content:center;height:100vh}
+  .card{max-width:900px;padding:48px;border-radius:18px;background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));box-shadow:0 18px 60px rgba(2,6,23,0.6);text-align:center}
+  h1{font-size:56px;margin:0 0 12px;letter-spacing:1px}
+  p{margin:0 0 26px;font-size:18px;color:rgba(255,255,255,0.94)}
+  .cta{display:inline-block;padding:14px 28px;border-radius:12px;background:linear-gradient(90deg,#FFD166,#FFB703);color:#08203a;font-weight:800;text-decoration:none;font-size:16px;box-shadow:0 8px 30px rgba(2,6,23,0.32)}
+  @media(max-width:520px){h1{font-size:34px} .card{padding:28px}}
+</style>
+</head>
+<body>
+  <div class="card" role="main" aria-live="polite">
+    <h1>Hello HRUSHIKESH 👋</h1>
+    <p>Welcome — you're one step away from joining the elite. Click below to visit SkillInspire and claim your high-converting affiliate link.</p>
+    <a class="cta" href="https://skillinspire.org" target="_blank" rel="noopener">Go to SkillInspire</a>
+  </div>
+</body>
+</html>`;
+
+  // Try normal open first (without using feature string that can make returned window null)
+  let win = window.open('', '_blank');
+  if (!win) {
+    // Popup was blocked
+    alert('Please allow popups for this site to open the Hello HRUSHIKESH page.');
+    return;
+  }
+
+  try {
+    // secure the opener and reliably write content
+    try { win.opener = null; } catch (e) { /* ignore if cross-browser issue */ }
+    win.document.open();
+    win.document.write(html);
+    win.document.close();
+    try { win.focus(); } catch (e) {}
+  } catch (err) {
+    // If write fails for any reason, fallback to opening a data: URL
+    const dataUrl = 'data:text/html;charset=utf-8,' + encodeURIComponent(html);
+    const win2 = window.open(dataUrl, '_blank');
+    if (!win2) {
+      alert('Popup blocked. Please allow popups for this site to open the Hello HRUSHIKESH page.');
+    } else {
+      try { win2.focus(); } catch (e) {}
+    }
+  }
+}
+</script>
+</body>
+</html>
